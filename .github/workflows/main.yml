@@ -16,7 +16,7 @@ jobs:
           mkdir -p source
           unzip -o machokoto-apk-source-new.zip -d source
 
-      - name: Set up Java
+               unzip -o machokoto-android-icon.zip 'app/src/main/res/mipmap-*/*' -d source - name: Set up Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
